@@ -1,0 +1,26 @@
+<div dir="rtl">
+
+# برامج م. أحمد سعد للماك
+
+برامج للماك بالعربي، كل برنامج بيشتغل بكود تفعيل لجهازك. افتح صفحة البرنامج ونزّله، وبعدين ابعتلي كود جهازك على واتساب.
+
+| البرنامج | بيعمل إيه |
+|---|---|
+| [**AS TV**](https://github.com/ahmedsartist-ux/AS-TV) | مشغّل IPTV للماك: قنوات مباشرة، أفلام، مسلسلات، تحميل وتسجيل. كل واحد بيحط اشتراكه هو (Xtream أو M3U). |
+| [**AS Island**](https://github.com/ahmedsartist-ux/AS-Island) | جزيرة النوتش للماك: حافظة للنسخ واللصق، راديو، ويوتيوب من فوق الشاشة. |
+| [**AS Barcode**](https://github.com/ahmedsartist-ux/AS-Barcode) | استوديو الباركود والـ QR: كل الأنواع، تصميم، وتصدير للطباعة. |
+| [**AS Fonts**](https://github.com/ahmedsartist-ux/AS-Fonts) | كل خطوطك في مكان واحد، آلاف الخطوط المجانية، واعرف الخط من صورة. |
+| [**AS Archive**](https://github.com/ahmedsartist-ux/AS-Archive) | ضغط وفك ضغط لكل الصيغ (zip، rar، 7z…) بسرعة وبالعربي. |
+| [**ADM**](https://github.com/ahmedsartist-ux/ADM) | مدير تحميلات سريع للماك مع إضافة للمتصفح. |
+| [**AS Struct**](https://github.com/ahmedsartist-ux/AS-Struct) | تحليل وتصميم إنشائي للماك: موديل، أحمال، تحليل، وتصميم على الكود المصري. |
+| [**CivilCAD**](https://github.com/ahmedsartist-ux/CivilCAD) | برنامج تصميم مدني للطرق والمساحة والحصر، شبه Civil 3D. |
+| [**Prim AS**](https://github.com/ahmedsartist-ux/Prim-AS) | تخطيط وجدولة المشروعات بنفس طريقة Primavera P6، وبيفتح ملفات XER. |
+| [**AS Vector**](https://github.com/ahmedsartist-ux/AS-Vector) | حوّل أي صورة لفيكتور نضيف بطبقات تفتح في Illustrator. |
+| [**AS Convert**](https://github.com/ahmedsartist-ux/AS-Convert) | تحويل ملفات PDF وكل الصيغ، دمج وتقسيم وضغط. |
+| [**AS Player**](https://github.com/ahmedsartist-ux/AS-Player-Mac) | مشغّل فيديو سريع للماك لكل الصيغ. |
+| [**AS Hasr**](https://github.com/ahmedsartist-ux/AS-Hasr) | حصر الكميات والتسعير وعروض الأسعار والفواتير للمهندسين. |
+| [**AS Remote**](https://github.com/ahmedsartist-ux/AS-Remote) | تحكّم في الماك من الآيفون والآيباد من أي مكان. |
+
+📞 للشراء والتفعيل والدعم: **م. أحمد سعد** — واتساب [01019752501](https://wa.me/201019752501)
+
+</div>
