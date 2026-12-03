@@ -21,6 +21,7 @@
 | [**AS Player**](https://github.com/ahmedsartist-ux/AS-Player-Mac) | مشغّل فيديو سريع للماك لكل الصيغ. |
 | [**AS Hasr**](https://github.com/ahmedsartist-ux/AS-Hasr) | حصر الكميات والتسعير وعروض الأسعار والفواتير للمهندسين. |
 | [**AS Remote**](https://github.com/ahmedsartist-ux/AS-Remote) | تحكّم في الماك من الآيفون والآيباد من أي مكان. |
+| [**AS Grab للماك**](https://github.com/ahmedsartist-ux/AS-Grab-Mac) | نزّل فيديو أو أغنية أو صورة من أي لينك على الماك، بالجودة اللي تختارها. |
 
 📞 للشراء والتفعيل والدعم: **م. أحمد سعد** — واتساب [01019752501](https://wa.me/201019752501)
 
